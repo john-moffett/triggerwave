@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Friday Night '89 · TriggerWave</title>
+<!-- The game's development trailer, at a short address to share. The video is unlisted on YouTube, so this page asks search engines to leave it out
+     too, and nothing else on the site links here. For another video, change its id (7OZRl3j8i3o) in all three places. -->
+<meta name="robots" content="noindex">
+<meta name="description" content="Watch the development trailer for Friday Night '89.">
+<meta name="theme-color" content="#0b0a1c">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="TriggerWave">
+<meta property="og:url" content="https://triggerwave.com/voyager">
+<meta property="og:title" content="Friday Night '89">
+<meta property="og:description" content="Watch the development trailer.">
+<meta property="og:image" content="https://i.ytimg.com/vi/7OZRl3j8i3o/maxresdefault.jpg">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="720">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="/assets/favicon.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="preload" as="font" href="/assets/fonts/BigShouldersDisplay-Black.ttf" type="font/ttf" crossorigin>
+<style>
+@font-face { font-family: "Big Shoulders"; src: url("/assets/fonts/BigShouldersDisplay-Black.ttf") format("truetype"); font-weight: 900; font-display: swap; }
+@font-face { font-family: "Libre Franklin"; src: url("/assets/fonts/LibreFranklin-Medium.otf") format("opentype"); font-weight: 500; font-display: swap; }
+@font-face { font-family: "Libre Franklin"; src: url("/assets/fonts/LibreFranklin-SemiBold.otf") format("opentype"); font-weight: 600; font-display: swap; }
+:root {
+  --night: #0b0a1c; --text: #f8f0e3; --muted: #c1b4cf; --amber: #ffb84d; --pink: #ff4d7e; --line: rgba(255, 214, 170, 0.18);
+  --display: "Big Shoulders", "Arial Narrow", Impact, sans-serif;
+  --body: "Libre Franklin", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { background: var(--night); -webkit-text-size-adjust: 100%; }
+/* the sky just after sundown: night above, the last of the light along the bottom */
+body { min-height: 100vh; min-height: 100svh; display: flex; flex-direction: column; color: var(--text); font: 500 16px/1.6 var(--body); overflow-x: hidden;
+  background: linear-gradient(to bottom, #0b0a1c 0%, #16102f 42%, #3a1748 70%, #7c2450 90%, #a8364d 100%) no-repeat; }
+a { color: inherit; }
+
+.bar { padding: max(18px, env(safe-area-inset-top)) max(20px, env(safe-area-inset-right)) 0 max(20px, env(safe-area-inset-left)); }
+.studio { font: 900 18px/1 var(--display); letter-spacing: 0.22em; text-transform: uppercase; text-decoration: none; color: #fff; }
+
+/* the film is as wide as the window lets it be with the title above it and the foot below, and the title lines up with it */
+main { flex: 1; display: flex; flex-direction: column; justify-content: center; margin: 0 auto; padding: 32px 0 28px;
+  width: min(100% - 40px, 1120px, max(300px, (100vh - 346px) * 16 / 9)); }
+.kicker { font: 900 14px/1 var(--display); letter-spacing: 0.3em; text-transform: uppercase; color: var(--amber); }
+h1 { margin: 10px 0 20px; font: 900 clamp(50px, 14.2vw, 104px)/0.9 var(--display); letter-spacing: -0.005em; color: #fff3d6; text-shadow: 0 3px 0 var(--pink); }
+.film { position: relative; aspect-ratio: 16 / 9; background: #000; border: 1px solid var(--line); box-shadow: 0 24px 70px rgba(4, 2, 14, 0.6); }
+.film iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.else { position: relative; margin-top: 16px; font-size: 15px; color: var(--muted); }
+.else a { color: var(--text); font-weight: 600; text-underline-offset: 3px; }
+/* a phone on its side: the film fills the height, with the title above it */
+@media (max-height: 520px) and (orientation: landscape) { main { width: min(100% - 40px, 100vh * 16 / 9); } }
+a:focus-visible { outline: 2px solid var(--amber); outline-offset: 4px; }
+
+footer { display: flex; flex-wrap: wrap; gap: 6px 20px; justify-content: center; font-size: 13px; color: rgba(255, 240, 225, 0.86);
+  padding: 18px 20px max(22px, env(safe-area-inset-bottom)); }
+</style>
+</head>
+<body>
+
+<header class="bar"><a class="studio" href="/">TriggerWave</a></header>
+
+<main>
+  <p class="kicker">Development trailer</p>
+  <h1>Friday Night ’89</h1>
+  <div class="film">
+    <iframe src="https://www.youtube-nocookie.com/embed/7OZRl3j8i3o?rel=0&amp;playsinline=1" title="Friday Night ’89 development trailer"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+      referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+  </div>
+  <p class="else">Not playing? <a href="https://www.youtube.com/watch?v=7OZRl3j8i3o" target="_blank" rel="noopener">Watch it on YouTube</a></p>
+</main>
+
+<footer>
+  <span>© 2026 TriggerWave LLC</span>
+  <a href="/privacy.html">Privacy policy</a>
+</footer>
+
+</body>
+</html>
